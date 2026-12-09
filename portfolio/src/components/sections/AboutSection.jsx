@@ -9,9 +9,9 @@ const AboutSection = () => {
   const corePillars = [
     {
       title: 'High-Concurrency Microservices',
-      desc: 'Java 21, Spring Boot, and virtual threads for high-throughput enterprise event notifications.',
+      desc: 'Java 25, Spring Boot, and virtual threads for high-throughput enterprise event notifications.',
       icon: Code2,
-      tag: 'Java 21 • Spring Boot',
+      tag: 'Java 25 • Spring Boot',
       bg: 'bg-surface',
       rot: '-rotate-1',
     },

@@ -62,7 +62,7 @@ const PhilosophySection = () => {
                 <span>Continuous Optimization</span>
               </div>
               <p className="font-hand text-lg sm:text-xl text-secondary leading-relaxed mb-4">
-                From migrating microservices to Java 21 virtual threads to training lightweight YOLOv10 computer vision networks for edge mobile phones, true elegance is delivering maximum performance with minimal overhead.
+                From migrating microservices to Java 25 virtual threads to training lightweight YOLOv10 computer vision networks for edge mobile phones, true elegance is delivering maximum performance with minimal overhead.
               </p>
             </div>
 

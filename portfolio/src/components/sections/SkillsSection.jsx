@@ -13,14 +13,18 @@ const SkillsSection = () => {
       bg: 'bg-surface',
       rot: '-rotate-1',
       skills: [
-        'Java (8 - 21)',
+        'Java (8 - 25)',
         'Python',
         'JavaScript / TypeScript',
-        'Spring Boot & Spring Cloud',
+        'ReactJS & NodeJS',
+        'HTML & CSS',
+        'Spring, Spring Boot & Cloud',
         'Hibernate',
         'Virtual Threads & Reactive',
         'System Design (HLD/LLD)',
         'SOLID & Design Patterns',
+        'Object-Oriented Design',
+        'CAP Theorem',
         'Data Structures & Algorithms',
         'REST & GraphQL APIs',
         'JUnit & Mockito',
@@ -53,6 +57,8 @@ const SkillsSection = () => {
         'Retrieval-Augmented Gen (RAG)',
         'LangChain & LlamaIndex',
         'ChromaDB Vector Store',
+        'Google ADK (Agent Dev Kit)',
+        'Microsoft Agent Framework',
         'YOLOv10 Object Detection',
         'MediaPipe',
         'Local LLMs (Gemma 3, Qwen, DeepSeek)',
@@ -75,13 +81,13 @@ const SkillsSection = () => {
         'Fortify SAST Security',
         'FedRAMP & SOC 2 Audits',
         'Splunk & Grafana Monitoring',
-        'Maven & Gradle',
+        'Maven, Gradle & Ant',
       ],
     },
   ];
 
   const devTools = [
-    'IntelliJ IDEA', 'VS Code', 'Cursor', 'Antigravity', 'Claude Code', 'Codex',
+    'IntelliJ IDEA', 'Eclipse', 'VS Code', 'Cursor', 'Antigravity', 'Kiro', 'Claude Code', 'Codex',
     'GitHub Copilot', 'Postman', 'Git / GitLab / GitHub', 'Jira', 'Confluence', 'Oracle SQL Developer'
   ];
 

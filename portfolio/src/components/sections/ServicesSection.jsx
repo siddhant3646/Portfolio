@@ -10,16 +10,16 @@ const ServicesSection = () => {
     {
       title: 'Distributed Systems & Event Streams',
       subtitle: 'BACKEND ARCHITECTURE',
-      desc: 'Architecting enterprise Spring Boot backends with Java 21, reactive event streaming with Apache Kafka & Flink, and PostgreSQL/Redis optimizations for sub-second responses.',
+      desc: 'Architecting enterprise Spring Boot backends with Java 25, reactive event streaming with Apache Kafka & Flink, and PostgreSQL/Redis optimizations for sub-second responses.',
       features: [
-        'Java 21 virtual threads migration (15% latency drop)',
+        'Java 17 → 25 virtual threads migration (15% latency drop)',
         'Kafka & Flink stream processing for real-time reporting',
         'Spring Boot microservices reducing dispute time < 2s',
         'Robust REST & GraphQL APIs with comprehensive JUnit tests',
       ],
       bg: 'bg-surface',
       rot: '-rotate-1',
-      tag: 'Java 21 • Kafka • Spring Boot',
+      tag: 'Java 25 • Kafka • Spring Boot',
     },
     {
       title: 'GenAI, RAG & Edge Vision',

@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { motion as Motion, useInView } from 'framer-motion';
-import { ArrowUpRight, Github, Star, ExternalLink, Cpu, Database, Eye, Bot } from 'lucide-react';
+import { ArrowUpRight, Github, Star, ExternalLink, Cpu, Database, Eye, Bot, Globe, Workflow } from 'lucide-react';
 
 const ProjectsSection = () => {
   const ref = useRef(null);
@@ -45,11 +45,33 @@ const ProjectsSection = () => {
       tag: 'DISTRIBUTED DATA STREAMING',
       desc: 'Event-driven microservices processing 10M+ daily transactions, dropping dispute resolution latencies to under 2s with Kafka, Spark, Flink, Airflow, and DBT on AWS.',
       specs: ['10M+ Daily Transactions', '< 2s Latency', 'Kafka & Spark Streams'],
-      tech: ['Java 21', 'Spring Boot', 'Apache Kafka', 'Spark', 'Flink', 'Airflow', 'DBT', 'AWS'],
+      tech: ['Java 25', 'Spring Boot', 'Apache Kafka', 'Spark', 'Flink', 'Airflow', 'DBT', 'AWS'],
       github: 'https://github.com/siddhant3646',
       bg: 'bg-muted',
       rot: '-rotate-2',
       icon: Database,
+    },
+    {
+      title: 'Autonomous Browser Agent',
+      tag: 'AGENTIC AI & WEB AUTOMATION',
+      desc: 'Multi-worker autonomous web automation agent using Python, Playwright, and LLM routing (Gemma 4, Gemini Flash) with atomic rate-limit ledgers and session persistence, automating end-to-end form discovery and submission with 95%+ execution reliability.',
+      specs: ['95%+ Execution Reliability', 'Atomic Rate-Limit Ledgers', 'Session Persistence', 'LLM Routing'],
+      tech: ['Python', 'Playwright', 'Gemma 4', 'Gemini Flash', 'LLM Routing'],
+      github: 'https://github.com/siddhant3646',
+      bg: 'bg-postit',
+      rot: 'rotate-1',
+      icon: Globe,
+    },
+    {
+      title: 'Custom AI-DLC Platform',
+      tag: 'AGENTIC SDLC & AI PLATFORM',
+      desc: 'Custom AI-DLC platform built on an open-source AWS AI-DLC foundation with bespoke AI skills and workflow extensions, eliminating manual SDLC bottlenecks through internal tool integrations and accelerating feature delivery cycles by 40%.',
+      specs: ['40% Faster Feature Delivery', 'Custom AI Skills & Workflows', 'Standardized AI-Assisted Development'],
+      tech: ['AWS', 'AI-DLC', 'AI Skills', 'CI/CD', 'Workflow Automation'],
+      github: 'https://github.com/siddhant3646',
+      bg: 'bg-surface',
+      rot: '-rotate-1',
+      icon: Workflow,
     },
   ];
 

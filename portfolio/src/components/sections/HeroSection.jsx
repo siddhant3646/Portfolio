@@ -55,7 +55,7 @@ const HeroSection = () => {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="font-hand text-lg sm:text-xl md:text-2xl text-secondary leading-relaxed mb-8 max-w-xl"
             >
-              Software Engineer at <span className="font-bold text-blue-pen underline decoration-wavy decoration-red-pen">Everbridge</span> (previously Fiserv) in Bangalore. 4.2+ years crafting distributed microservices, 10M+ transaction pipelines, and 5M+ document RAG architectures.
+              Software Engineer at <span className="font-bold text-blue-pen underline decoration-wavy decoration-red-pen">Everbridge</span> (previously Fiserv) in Bangalore. 4.5+ years crafting distributed microservices, 10M+ transaction pipelines, and 5M+ document RAG architectures.
             </Motion.p>
 
             {/* Action Buttons with Hand-drawn Press Physics */}
@@ -109,7 +109,7 @@ const HeroSection = () => {
               <ul className="font-hand text-lg sm:text-xl text-ink space-y-2.5 mb-6">
                 <li className="flex items-start gap-2">
                   <span className="text-red-pen font-bold">✓</span>
-                  <span>Software Developer @ <strong className="text-blue-pen">Everbridge</strong></span>
+                  <span>Software Engineer 2 @ <strong className="text-blue-pen">Everbridge</strong></span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-pen font-bold">✓</span>
@@ -144,9 +144,9 @@ const HeroSection = () => {
           className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6"
         >
           {[
-            { value: '4.2+', label: 'Years Experience', note: 'Distributed Backends', rot: '-rotate-1', bg: 'bg-surface' },
-            { value: '190+', label: 'Stories Resolved', note: 'High Reliability', rot: 'rotate-2', bg: 'bg-postit' },
-            { value: '45+', label: 'APIs & Services', note: 'Java 21 / Spring', rot: '-rotate-2', bg: 'bg-surface' },
+            { value: '4.5+', label: 'Years Experience', note: 'Distributed Backends', rot: '-rotate-1', bg: 'bg-surface' },
+            { value: '300+', label: 'Stories Resolved', note: 'High Reliability', rot: 'rotate-2', bg: 'bg-postit' },
+            { value: '125+', label: 'APIs & Services', note: 'Java 25 / Spring', rot: '-rotate-2', bg: 'bg-surface' },
             { value: '40%', label: 'Performance Gain', note: 'Latency Optimization', rot: 'rotate-1', bg: 'bg-muted' },
           ].map((stat) => (
             <div
