@@ -13,40 +13,40 @@
 
   /* Sketch palette. Utilities resolve these through var(), so html.dark below
      re-skins the whole site without per-element dark: variants. */
-  --color-paper: #fdfbf7;
+  --color-paper: #fbf7ee;
   --color-surface: #ffffff;
-  --color-ink: #2d2d2d;
-  --color-secondary: #66615b;
-  --color-outline: #2d2d2d;
-  --color-shadow: #2d2d2d;
-  --color-grid: #e5e0d8;
-  --color-muted: #e5e0d8;
-  --color-postit: #fff9c4;
-  --color-red-pen: #b52f39;
-  --color-blue-pen: #2d5da1;
+  --color-ink: #272523;
+  --color-secondary: #5a544c;
+  --color-outline: #2b2927;
+  --color-shadow: #2b2927;
+  --color-grid: #d8d1c4;
+  --color-muted: #dfd7c9;
+  --color-postit: #fff1a8;
+  --color-red-pen: #a52a33;
+  --color-blue-pen: #24518f;
 
   /* Text placed on top of each saturated fill, kept legible in both themes. */
   --color-on-red: #ffffff;
   --color-on-blue: #ffffff;
-  --color-on-postit: #2d2d2d;
+  --color-on-postit: #272523;
 }
 
 html.dark {
-  --color-paper: #131820;
-  --color-surface: #1c2430;
-  --color-ink: #eee9df;
-  --color-secondary: #bec5d0;
-  --color-outline: #7d899b;
-  --color-shadow: #080c13;
-  --color-grid: #29313d;
-  --color-muted: #252e3b;
-  --color-postit: #2e3541;
-  --color-red-pen: #ff8e88;
-  --color-blue-pen: #98c3ff;
+  --color-paper: #11161f;
+  --color-surface: #1d2734;
+  --color-ink: #f1ece2;
+  --color-secondary: #c8cfda;
+  --color-outline: #8d99ac;
+  --color-shadow: #05080e;
+  --color-grid: #303a49;
+  --color-muted: #2b3544;
+  --color-postit: #2e3847;
+  --color-red-pen: #ff8a82;
+  --color-blue-pen: #8fc2ff;
 
   --color-on-red: #1a0709;
   --color-on-blue: #0b1626;
-  --color-on-postit: #f2f4f7;
+  --color-on-postit: #f4f6f9;
 
   color-scheme: dark;
 }
@@ -139,9 +139,9 @@ html.dark {
 
   /* Tape Strip */
   .tape-strip {
-    background: color-mix(in srgb, var(--color-muted) 70%, transparent);
-    border: 1px dashed color-mix(in srgb, var(--color-ink) 20%, transparent);
-    box-shadow: 0 1px 2px color-mix(in srgb, var(--color-ink) 8%, transparent);
+    background: color-mix(in srgb, var(--color-muted) 80%, transparent);
+    border: 1px dashed color-mix(in srgb, var(--color-ink) 30%, transparent);
+    box-shadow: 0 1px 2px color-mix(in srgb, var(--color-ink) 10%, transparent);
   }
 
   /* Thumbtack Pin */
@@ -177,14 +177,14 @@ html.dark {
     left: 0;
     width: 100%;
     height: 4px;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath d='M0 10 Q 25 20, 50 10 T 100 10' stroke='%23b52f39' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath d='M0 10 Q 25 20, 50 10 T 100 10' stroke='%23a52a33' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
     background-size: 100% 100%;
     background-repeat: no-repeat;
   }
 
   /* The squiggle is an inline SVG data URL, so its stroke can't read var(). */
   html.dark .scribble-underline::after {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath d='M0 10 Q 25 20, 50 10 T 100 10' stroke='%23ff8e88' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath d='M0 10 Q 25 20, 50 10 T 100 10' stroke='%23ff8a82' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
   }
 }
 

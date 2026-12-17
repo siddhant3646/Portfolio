@@ -73,7 +73,7 @@ const Navbar = () => {
           </a>
 
           {/* Desktop Nav Links */}
-          <div className="hidden xl:flex shrink-0 items-center gap-3 bg-surface/90 backdrop-blur-sm border-2 border-outline wobbly px-4 py-2 sketch-shadow-sm">
+          <div className="hidden xl:flex shrink-0 items-center gap-3 bg-surface backdrop-blur-sm border-2 border-outline wobbly px-4 py-2 sketch-shadow-sm">
             {navLinks.map((link) => (
               <a
                 key={link.name}

@@ -90,7 +90,7 @@ const AboutSection = () => {
                 </p>
               </div>
 
-              <div className="pt-3 border-t-2 border-dashed border-outline/40 font-hand text-sm font-bold text-blue-pen">
+              <div className="pt-3 border-t-2 border-dashed border-outline/55 font-hand text-sm font-bold text-blue-pen">
                 🏷️ {pillar.tag}
               </div>
             </Motion.div>

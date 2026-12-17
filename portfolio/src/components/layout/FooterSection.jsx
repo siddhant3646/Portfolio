@@ -15,7 +15,7 @@ const FooterSection = () => {
   ];
 
   return (
-    <footer className="py-12 px-4 sm:px-8 md:px-12 paper-texture border-t-2 border-dashed border-outline/40 text-ink relative overflow-hidden">
+    <footer className="py-12 px-4 sm:px-8 md:px-12 paper-texture border-t-2 border-dashed border-outline/55 text-ink relative overflow-hidden">
       <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 font-hand text-lg">
         {/* Brand Copyright */}
         <div className="flex items-center gap-2">
