@@ -91,7 +91,7 @@ const ExperienceSection = () => {
               <div className="absolute -top-3.5 left-8 w-24 h-6 tape-strip" />
 
               {/* Header */}
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-4 border-b-2 border-dashed border-outline/40">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-4 border-b-2 border-dashed border-outline/55">
                 <div>
                   <div className="flex items-center gap-2.5 mb-1">
                     <h3 className="font-heading font-bold text-2xl sm:text-3xl text-ink">
@@ -130,7 +130,7 @@ const ExperienceSection = () => {
               </ul>
 
               {/* Tech Badges */}
-              <div className="flex flex-wrap gap-2 pt-4 border-t-2 border-dashed border-outline/40">
+              <div className="flex flex-wrap gap-2 pt-4 border-t-2 border-dashed border-outline/55">
                 {exp.tech.map((t) => (
                   <span
                     key={t}
@@ -164,7 +164,7 @@ const ExperienceSection = () => {
                 Vellore Institute of Technology (VIT), Bhopal
               </p>
             </div>
-            <div className="font-hand text-sm text-blue-pen font-bold mt-4 pt-2 border-t border-dashed border-outline/40">
+            <div className="font-hand text-sm text-blue-pen font-bold mt-4 pt-2 border-t border-dashed border-outline/55">
               📅 Jun 2018 - May 2022
             </div>
           </Motion.div>

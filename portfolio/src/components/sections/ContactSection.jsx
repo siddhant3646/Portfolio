@@ -146,7 +146,7 @@ const ContactSection = () => {
               {/* Tape strip */}
               <div className="absolute -top-3.5 right-12 w-24 h-6 tape-strip -rotate-1" />
 
-              <div className="font-heading font-bold text-2xl text-ink mb-6 pb-2 border-b-2 border-dashed border-outline/40">
+              <div className="font-heading font-bold text-2xl text-ink mb-6 pb-2 border-b-2 border-dashed border-outline/55">
                 📝 Send Me a Message
               </div>
 
@@ -173,7 +173,7 @@ const ContactSection = () => {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder="e.g. Alex Smith"
-                      className="w-full px-4 py-2.5 bg-paper border-2 border-outline wobbly font-hand text-lg text-ink placeholder:text-secondary focus:border-blue-pen focus:outline-none focus:ring-2 focus:ring-blue-pen/20 transition-all"
+                      className="w-full px-4 py-2.5 bg-paper border-2 border-outline wobbly font-hand text-lg text-ink placeholder:text-secondary focus:border-blue-pen focus:outline-none focus:ring-2 focus:ring-blue-pen/30 transition-all"
                     />
                   </div>
 
@@ -188,7 +188,7 @@ const ContactSection = () => {
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       placeholder="alex@company.com"
-                      className="w-full px-4 py-2.5 bg-paper border-2 border-outline wobbly font-hand text-lg text-ink placeholder:text-secondary focus:border-blue-pen focus:outline-none focus:ring-2 focus:ring-blue-pen/20 transition-all"
+                      className="w-full px-4 py-2.5 bg-paper border-2 border-outline wobbly font-hand text-lg text-ink placeholder:text-secondary focus:border-blue-pen focus:outline-none focus:ring-2 focus:ring-blue-pen/30 transition-all"
                     />
                   </div>
 
@@ -203,7 +203,7 @@ const ContactSection = () => {
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                       placeholder="Tell me about your project, idea, or open role..."
-                      className="w-full px-4 py-2.5 bg-paper border-2 border-outline wobbly font-hand text-lg text-ink placeholder:text-secondary focus:border-blue-pen focus:outline-none focus:ring-2 focus:ring-blue-pen/20 transition-all resize-none"
+                      className="w-full px-4 py-2.5 bg-paper border-2 border-outline wobbly font-hand text-lg text-ink placeholder:text-secondary focus:border-blue-pen focus:outline-none focus:ring-2 focus:ring-blue-pen/30 transition-all resize-none"
                     />
                   </div>
 

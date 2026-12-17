@@ -101,7 +101,7 @@ const HeroSection = () => {
               <div className="absolute -top-3 left-1/2 -translate-x-1/2 pin-tack" />
 
               {/* Sticky Note Content */}
-              <div className="font-heading font-bold text-2xl text-ink border-b-2 border-dashed border-outline/40 pb-2 mb-4 flex items-center justify-between">
+              <div className="font-heading font-bold text-2xl text-ink border-b-2 border-dashed border-outline/55 pb-2 mb-4 flex items-center justify-between">
                 <span>📌 Developer Profile</span>
                 <span className="text-sm font-hand text-red-pen">v4.2</span>
               </div>
@@ -129,7 +129,7 @@ const HeroSection = () => {
                 </li>
               </ul>
 
-              <div className="bg-surface/80 border-2 border-outline wobbly p-3 text-center font-hand text-sm text-ink">
+              <div className="bg-surface border-2 border-outline wobbly p-3 text-center font-hand text-sm text-ink">
                 ☕ 1000+ Cups of Coffee & Counting!
               </div>
             </div>

@@ -120,7 +120,7 @@ const SkillsSection = () => {
               {/* Tape strip at top */}
               <div className="absolute -top-3 left-8 w-24 h-6 tape-strip" />
 
-              <div className="flex items-center gap-3 mb-4 pb-3 border-b-2 border-dashed border-outline/40">
+              <div className="flex items-center gap-3 mb-4 pb-3 border-b-2 border-dashed border-outline/55">
                 <div className="w-10 h-10 bg-surface border-2 border-outline wobbly-circle flex items-center justify-center text-red-pen">
                   <cat.icon size={20} />
                 </div>

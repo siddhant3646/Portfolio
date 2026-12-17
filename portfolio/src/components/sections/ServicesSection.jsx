@@ -86,7 +86,7 @@ const ServicesSection = () => {
               </div>
 
               {/* Tag Footer */}
-              <div className="pt-4 border-t-2 border-dashed border-outline/40 font-hand text-sm font-bold text-blue-pen">
+              <div className="pt-4 border-t-2 border-dashed border-outline/55 font-hand text-sm font-bold text-blue-pen">
                 🏷️ {cap.tag}
               </div>
             </Motion.div>

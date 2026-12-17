@@ -41,7 +41,7 @@ const PhilosophySection = () => {
               </p>
             </div>
 
-            <div className="pt-4 border-t-2 border-dashed border-outline/40 font-hand text-sm text-secondary italic">
+            <div className="pt-4 border-t-2 border-dashed border-outline/55 font-hand text-sm text-secondary italic">
               &quot;If you can&apos;t explain the system flow on a napkin, it&apos;s too complicated.&quot;
             </div>
           </Motion.div>
@@ -66,7 +66,7 @@ const PhilosophySection = () => {
               </p>
             </div>
 
-            <div className="pt-4 border-t-2 border-dashed border-outline/40 font-hand text-sm text-secondary italic">
+            <div className="pt-4 border-t-2 border-dashed border-outline/55 font-hand text-sm text-secondary italic">
               &quot;Measure twice, optimize once, automate always.&quot;
             </div>
           </Motion.div>

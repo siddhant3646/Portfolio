@@ -140,7 +140,7 @@ const ProjectsSection = () => {
               </div>
 
               {/* Tech Tags */}
-              <div className="flex flex-wrap gap-1.5 pt-4 border-t-2 border-dashed border-outline/40">
+              <div className="flex flex-wrap gap-1.5 pt-4 border-t-2 border-dashed border-outline/55">
                 {p.tech.map((t) => (
                   <span
                     key={t}
